@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Prashant Mishra | Mathematics SME & Content Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      color: #ed0e0e;
+      background: #20c095;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .header {
+      background: linear-gradient(135deg, #95df26, #6789e5);
+      color: #62217e;
+      padding-bottom: 2rem;
+    }
+
+    .nav {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 1rem 1rem 0.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-weight: 750;
+      font-size: 3.1rem;
+      color: #ed6700;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 0.90rem;
+      font-size: 1rem;
+    }
+
+    .nav-links a {
+      color: #f42f53;
+    }
+
+    .nav-links a:hover {
+      color: #a20be8;
+    }
+
+    .hero {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 2.5rem 1rem 3rem;
+      display: grid;
+      gap: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .hero {
+        grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+        align-items: center;
+      }
+    }
+
+    .hero-title {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero-sub {
+      font-size: 2rem;
+      font-weight: 800;
+      margin-bottom: 0.5rem;
+      color: #de7c0d;
+    }
+
+    .hero-subtitle {
+      font-size: 1.05rem;
+      margin-bottom: 0.75rem;
+      color: #d70f66;
+    }
+
+    .hero-summary {
+      font-size: 0.98rem;
+      max-width: 34rem;
+      color: #e5e7eb;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .btn-primary {
+      padding: 0.6rem 1.3rem;
+      background: #53b110;
+      color: #1f2933;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    .btn-outline {
+      padding: 0.6rem 1.3rem;
+      border-radius: 999px;
+      border: 1px solid #e5e7eb;
+      color: #970fdb;
+      font-size: 0.95rem;
+    }
+
+    .btn-primary:hover {
+      background: #8c0bf5;
+    }
+
+    .btn-outline:hover {
+      background: #53b110;
+    }
+
+    .hero-contact {
+      font-size: 0.9rem;
+      color: #0653ed;
+    }
+
+    .hero-contact a {
+      color: #facc15;
+    }
+
+    .hero-side {
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+      align-items: center;
+    }
+
+    .hero-photo-wrapper {
+      width: 220px;
+      height: 270px;
+      border-radius: 50%;
+      padding: 7px;
+      background: radial-gradient(circle at 30% 0, #81fb24, #1d4ed8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 18px 35px rgba(15, 23, 42, 0.55);
+    }
+
+    .hero-photo-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      overflow: hidden;
+      background: #0f172a;
+      border: 3px solid rgb(152, 18, 197);
+    }
+
+    .hero-photo-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transform: translateY(0);
+    }
+
+    .hero-card {
+      background: rgba(15, 23, 42, 0.65);
+      border-radius: 1rem;
+      padding: 1.2rem 1.1rem;
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      font-size: 0.9rem;
+      color: #e5e7eb;
+      width: 100%;
+      max-width: 260px;
+    }
+
+    .hero-card h3 {
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.65rem;
+      color: #e5e7eb;
+    }
+
+    .hero-card ul {
+      list-style: none;
+      display: grid;
+      gap: 0.35rem;
+    }
+
+    .hero-card li::before {
+      content: "• ";
+      color: #facc15;
+    }
+
+    .section {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 2.5rem 1rem;
+    }
+
+    .section-title {
+      font-size: 1.6rem;
+      margin-bottom: 1.5rem;
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-title::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -0.4rem;
+      width: 3rem;
+      height: 2px;
+      background: #2563eb;
+    }
+
+    .two-col {
+      display: grid;
+      gap: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .two-col {
+        grid-template-columns: 2fr 1.3fr;
+      }
+    }
+
+    .experience-list {
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    .exp-item {
+      background: #ffffff;
+      border-radius: 0.75rem;
+      padding: 1.25rem 1.25rem 1.1rem;
+      border: 1px solid #e5e7eb;
+    }
+
+    .exp-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.3rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .exp-role {
+      font-weight: 600;
+      font-size: 1rem;
+    }
+
+    .exp-company {
+      font-size: 0.9rem;
+      color: #4b5563;
+      margin-bottom: 0.3rem;
+    }
+
+    .exp-meta {
+      font-size: 0.85rem;
+      color: #6b7280;
+      margin-bottom: 0.25rem;
+    }
+
+    .exp-points {
+      margin-left: 1rem;
+      font-size: 0.9rem;
+      color: #374151;
+    }
+
+    .exp-points li {
+      margin-bottom: 0.15rem;
+    }
+
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      list-style: none;
+      font-size: 0.85rem;
+    }
+
+    .pill {
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      background: #e5e7eb;
+      color: #111827;
+    }
+
+    .pill-alt {
+      background: #dbeafe;
+      color: #1d4ed8;
+    }
+
+    .subsection-title {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 0.6rem;
+      margin-top: 1rem;
+    }
+
+    .edu-item {
+      margin-bottom: 0.8rem;
+      font-size: 0.95rem;
+    }
+
+    .edu-degree {
+      font-weight: 600;
+    }
+
+    .edu-meta {
+      font-size: 0.85rem;
+      color: #6b7280;
+    }
+
+    .lang-list,
+    .interest-list {
+      list-style: none;
+      font-size: 0.9rem;
+    }
+
+    .lang-list li,
+    .interest-list li {
+      margin-bottom: 0.2rem;
+    }
+
+    .contact-section {
+      text-align: center;
+    }
+
+    .contact-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.2rem;
+      margin-top: 1rem;
+      font-size: 0.95rem;
+    }
+
+    .contact-item span {
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #a105f0;
+      margin-bottom: 0.15rem;
+    }
+
+    .contact-link {
+      color: #080808;
+      font-weight: 500;
+      word-break: break-all;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 1.5rem 1rem 2rem;
+      font-size: 0.85rem;
+      color: #6b7280;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header & Hero -->
+  <header class="header" id="home">
+    <nav class="nav">
+      <a href="#home" class="logo">Prashant Mishra</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <div>
+        <h1 class="hero-title">Mathematics Subject Matter Expert & Content Developer</h1>
+        <h2 class="hero-Sub">(Academic content Specialist)</h2>
+        <p class="hero-subtitle">Designing clear, curriculum-aligned Mathematics content for K-12 & Higher Mathematics.
+        </p>
+        <p class="hero-summary">
+          Detail-oriented and innovative Mathematics Content Developer with hands-on experience in
+          curriculum-aligned content, question design, and quality-focused review for CBSE, ICSE, and international
+          standards.
+        </p>
+        <div class="hero-actions">
+          <a href="#experience" class="btn-primary">View Experience</a>
+          <a href="#contact" class="btn-outline">Work with me</a>
+        </div>
+        <p class="hero-contact">
+          Based in Hauz Khas, New Delhi • Open to remote, hybrid and on-site opportunities.
+        </p>
+      </div>
+
+      <div class="hero-side">
+        <div class="hero-photo-wrapper">
+          <div class="hero-photo-inner">
+            <img src="ChatGPT Image Dec 26, 2025, 07_24_24 PM.png" alt="Prashant Mishra portrait" />
+          </div>
+        </div>
+        <aside class="hero-card">
+          <h3>Quick highlights</h3>
+          <ul>
+            <li>Led 20–25 SMEs, achieving 100% on-time delivery with 95%+ content accuracy.</li>
+            <li>Designed and reviewed 2,000+ curriculum-aligned questions and solutions.</li>
+            <li>Reduced review errors by 30% and improved turnaround time by 25%.</li>
+            <li>3× Employee of the Month for high-quality content delivery.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </header>
+
+  <!-- About & Skills -->
+  <main>
+    <section class="section" id="about">
+      <h2 class="section-title">About</h2>
+      <div class="two-col">
+        <div>
+          <p>
+            Prashant Mishra is a Mathematics Teacher and Subject Matter Expert focused on creating conceptually clear,
+            engaging, and pedagogically sound learning materials for diverse learners.
+          </p>
+          <p>
+            His work spans curriculum design, assessment creation, and step-by-step solution authoring that supports
+            both
+            online and classroom-based learning environments.
+          </p>
+        </div>
+        <div>
+          <h3 class="subsection-title">Core strengths</h3>
+          <ul class="pill-list">
+            <li class="pill">Curriculum-aligned content</li>
+            <li class="pill">Concept simplification</li>
+            <li class="pill">Assessment design</li>
+            <li class="pill">Content review & QA</li>
+            <li class="pill">Team leadership</li>
+            <li class="pill">Online & offline teaching</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <h2 class="section-title">Experience</h2>
+      <div class="experience-list">
+        <article class="exp-item">
+          <div class="exp-header">
+            <span class="exp-role">Senior Specialist – Subject Matter Expert (Mathematics)</span>
+            <span class="exp-meta">Aug 2025 – Oct 2025 · Noida</span>
+          </div>
+          <div class="exp-company">Innovalance Learning Systems Pvt. Ltd.</div>
+          <ul class="exp-points">
+            <li>Led a team of 20–25 SMEs, achieving 100% on-time delivery with 95%+ content accuracy.</li>
+            <li>Designed and reviewed 2,000+ high-quality questions, assessments, and solutions aligned with CBSE, ICSE,
+              and international standards.</li>
+            <li>Streamlined review workflows, reducing errors by 30% and improving turnaround time by 25%.</li>
+            <li>Mentored new SMEs and conducted training sessions to standardize quality benchmarks.</li>
+            <li>Collaborated with management and cross-functional teams on project roadmaps and resource allocation.
+            </li>
+          </ul>
+        </article>
+
+        <article class="exp-item">
+          <div class="exp-header">
+            <span class="exp-role">Experienced Subject Matter Expert (Mathematics)</span>
+            <span class="exp-meta">Dec 2023 – Jul 2025 · Noida</span>
+          </div>
+          <div class="exp-company">Innovalance Learning Systems Pvt. Ltd.</div>
+          <ul class="exp-points">
+            <li>Developed curriculum-aligned content, worksheets, and assessments for Grades 6–12.</li>
+            <li>Ensured 100% compliance with academic guidelines, Bloom’s Taxonomy, and pedagogy standards.</li>
+            <li>Collaborated with cross-functional teams to deliver large-scale content projects within deadlines.</li>
+          </ul>
+        </article>
+
+        <article class="exp-item">
+          <div class="exp-header">
+            <span class="exp-role">Subject Matter Expert (Mathematics)</span>
+            <span class="exp-meta">Jul 2023 – Dec 2023 · Noida</span>
+          </div>
+          <div class="exp-company">QA Solvers Inc.</div>
+          <ul class="exp-points">
+            <li>Solved 1,200+ advanced Mathematics problems with high accuracy and conceptual clarity.</li>
+            <li>Authored step-by-step solutions to support learner understanding and retention.</li>
+            <li>Maintained high quality benchmarks and strong student satisfaction ratings.</li>
+          </ul>
+        </article>
+
+        <article class="exp-item">
+          <div class="exp-header">
+            <span class="exp-role">Subject Matter Expert (Mathematics)</span>
+            <span class="exp-meta">Jun 2023 – Dec 2023 · Noida</span>
+          </div>
+          <div class="exp-company">Chegg India Pvt. Ltd.</div>
+          <ul class="exp-points">
+            <li>Resolved 1,000+ student queries across Algebra, Calculus, Trigonometry, and Applied Mathematics.</li>
+            <li>Maintained a 95%+ quality rating with consistently positive feedback.</li>
+            <li>Delivered plagiarism-free, accurate, and pedagogically sound solutions.</li>
+          </ul>
+        </article>
+
+        <article class="exp-item">
+          <div class="exp-header">
+            <span class="exp-role">Mathematics Teacher</span>
+            <span class="exp-meta">Apr 2021 – Mar 2023 · Kanpur</span>
+          </div>
+          <div class="exp-company">Future Growing Tutorials</div>
+          <ul class="exp-points">
+            <li>Taught Mathematics to CBSE, ICSE, and State Board students in online and offline modes.</li>
+            <li>Designed structured lesson plans, worksheets, and periodic assessments.</li>
+            <li>Improved student performance by 15–30% through conceptual clarity and personalized guidance.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills & Tools -->
+    <section class="section" id="skills">
+      <h2 class="section-title">Skills</h2>
+      <div class="two-col">
+        <div>
+          <h3 class="subsection-title">Core subject expertise</h3>
+          <ul class="pill-list">
+            <li class="pill-alt">Mathematics (Middle–Senior Secondary)</li>
+            <li class="pill-alt">Curriculum development & alignment</li>
+            <li class="pill-alt">Concept simplification & instructional design</li>
+            <li class="pill-alt">Question paper & assessment design</li>
+            <li class="pill-alt">Question bank & solution development</li>
+            <li class="pill-alt">Bloom’s Taxonomy & pedagogy</li>
+            <li class="pill-alt">Content review, editing & QA</li>
+            <li class="pill-alt">Activity-based, engaging content</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="subsection-title">Tools & platforms</h3>
+          <ul class="pill-list">
+            <li class="pill">MS Word, PowerPoint, Excel</li>
+            <li class="pill">Google Docs, Sheets, Slides</li>
+            <li class="pill">LMS: Moodle, Canvas, Blackboard</li>
+            <li class="pill">AI tools for content support</li>
+            <li class="pill">GeoGebra, Desmos, Wolfram|Alpha</li>
+            <li class="pill">Jamboard, Whiteboard.fi, Miro</li>
+            <li class="pill">Zoom, Google Meet, MS Teams</li>
+          </ul>
+          <h3 class="subsection-title">Soft skills</h3>
+          <ul class="pill-list">
+            <li class="pill">Analytical & problem-solving</li>
+            <li class="pill">Attention to detail</li>
+            <li class="pill">Effective communication</li>
+            <li class="pill">Leadership & mentoring</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & More -->
+    <section class="section" id="education">
+      <h2 class="section-title">Education & More</h2>
+      <div class="two-col">
+        <div>
+          <h3 class="subsection-title">Education</h3>
+          <div class="edu-item">
+            <div class="edu-degree">M.Sc. Mathematics — Pursuing</div>
+            <div class="edu-meta">Chatrapati Shahuji Maharaj University, Kanpur · Expected 2026</div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-degree">B.Sc. Mathematics</div>
+            <div class="edu-meta">Chatrapati Shahuji Maharaj University, Kanpur · Graduated 2023</div>
+          </div>
+
+          <h3 class="subsection-title">Awards & achievements</h3>
+          <ul class="lang-list">
+            <li>Employee of the Month (3×) – Innovalance Learning Systems (2024–25).</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="subsection-title">Languages</h3>
+          <ul class="lang-list">
+            <li>English — Fluent</li>
+            <li>Hindi — Native</li>
+          </ul>
+
+          <h3 class="subsection-title">Interests</h3>
+          <ul class="interest-list">
+            <li>Teaching and knowledge sharing.</li>
+            <li>Reading educational and self-improvement literature.</li>
+            <li>Travelling and exploring cultural experiences.</li>
+            <li>Listening to music for relaxation and creativity.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+      <h2 class="section-title">Contact</h2>
+      <p>
+        For collaboration, content development projects, or academic support, feel free to reach out using the details
+        below.
+      </p>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <span>Phone</span>
+          <a href="tel:+919335567114" class="contact-link">+91-9335567114</a>
+        </div>
+        <div class="contact-item">
+          <span>Email</span>
+          <a href="mailto:Prashant001m@gmail.com" class="contact-link">Prashant001m@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <span>LinkedIn</span>
+          <a href="https://linkedin.com/in/prashant" class="contact-link" target="_blank">
+            linkedin.com/in/prashant
+          </a>
+        </div>
+        <div class="contact-item">
+          <span>Location</span>
+          <span>Hauz Khas, New Delhi (110016)</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © 2026 Prashant Mishra · Mathematics Subject Matter Expert & Content Developer
+  </footer>
+</body>
+
+</html>
